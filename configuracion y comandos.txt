@@ -1,0 +1,12 @@
+instalar ollama
+ollama list 
+ollama pull "versión model"
+ollama run "versión model"
+
+install ollama Python 
+
+pip isntall ollama
+
+
+
+ pip install PyMuPDF
